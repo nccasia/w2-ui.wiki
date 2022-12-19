@@ -4,7 +4,7 @@ Welcome to the w2-ui wiki!
 
 Section | Description
 -- | --
-[Table of Contents](./toc) | List of all sections and sub-sections of the wiki page
+[Table of Contents](.) | List of all sections and sub-sections of the wiki page
 [Product Overview](./overview) | High-level overview of the product, including purpose, target audience, and key features
 [Describe Features](./features) | List and description of specific product features
 [Architecture and Design Concept](./design) | In-depth look at the underlying architecture and design concepts of the product

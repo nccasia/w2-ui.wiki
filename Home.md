@@ -1,5 +1,4 @@
-# Welcome to the w2-ui wiki!
-
+Welcome to the w2-ui wiki!
 
 ## Contents
 

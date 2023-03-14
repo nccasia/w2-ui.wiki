@@ -275,7 +275,7 @@ AND I click on the slide button at “My requests”
 THEN All tasks that requested by me are shown on the page  
 
 
-**4. ASSET & FACILITY PAGE**  
+**6. ASSET & FACILITY PAGE**  
 
 **US-014: Default of Device page **  
 
@@ -354,7 +354,7 @@ AND I click on the slide button at “My requests”
 THEN All tasks that requested by me are shown on the page  
 
 
-**5. TASK DETAIL**  
+**7. TASK DETAIL**  
 
 **US-017: Create a task detail page**  
 
@@ -398,7 +398,7 @@ GIVEN I am on a task detail
 WHEN I click on the Task History tab  
 THEN All the actions related to that task will be displayed from the newest to oldest order  
 
-**6. EMAIL NOTIFICATION**  
+**8. EMAIL NOTIFICATION**  
 
 **US-019:** 
 
@@ -419,7 +419,7 @@ AND I click on “View Task Detail” at the end of the mail
 THEN I will be directed to that Task Detail page  
 
 
-**7. HANDLE THE REQUEST**  
+**9. HANDLE THE REQUEST**  
 
 **US-020: **  
 

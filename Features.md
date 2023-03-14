@@ -75,7 +75,7 @@ GIVEN I am on the Homepage
 WHEN I click on a specific suggestion at the Homepage  
 THEN That related page will be displayed  
 
-**Scenario 2: Link menu option to a specific page  **
+**Scenario 2: Link menu option to a specific page**  
 GIVEN I am on the Homepage  
 WHEN I click on a specific option on the sidebar  
 THEN That related page will be displayed
@@ -89,7 +89,7 @@ THEN That related page will be displayed
 As a user of W2, I want to access My task page so that I can view all tasks belonging to me.  
 
 **Acceptance Criteria:**  
-**Scenario: **  
+**Scenario:**  
 GIVEN I am on the homepage  
 WHEN I click on “My task” option on the sidebar  
 THEN I will be directed to the “My task” page, containing:  
@@ -195,14 +195,14 @@ THEN All tasks that requested by me are shown on the page
 
 **US-011: Default of Office Page**  
 
-**Description: ** 
-As a user of W2, I want to have a page which will contain the Change Office request type only so that I will be able to send request and manage them easier
+**Description:**   
+As a user of W2, I want to have a page which will contain the Change Office request type only so that I will be able to send request and manage them easier  
 
 **Acceptance Criteria:**  
 
-**Scenario 1: Default of Office Page**  
-GIVEN I am on the homepage  
-WHEN I clicks on “Office” option at the sidebar  
+**Scenario 1: Default of Office Page**    
+GIVEN I am on the homepage    
+WHEN I clicks on “Office” option at the sidebar    
 THEN The a new page is displayed, containing:  
 * Title: Task (top left corner)  
 * Button: New task (top right corner)  
@@ -277,7 +277,7 @@ THEN All tasks that requested by me are shown on the page
 
 **6. ASSET & FACILITY PAGE**  
 
-**US-014: Default of Device page **  
+**US-014: Default of Device page**    
 
 **Description:**  
 As a user, I want to have a Device page which will contain the device request type only so that I will be able to find and manage them easier  
@@ -421,7 +421,7 @@ THEN I will be directed to that Task Detail page
 
 **9. HANDLE THE REQUEST**  
 
-**US-020: **  
+**US-020:**  
 
 **Description:**  
 As a PM of NCC, I want to have a permission to handle the task submitted by my staff or myself when I view the task details so that I can approve or reject the requests they made  

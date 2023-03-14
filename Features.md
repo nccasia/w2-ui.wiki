@@ -1,7 +1,7 @@
 # Features
 
-### USE CASE
-
+### USE CASE  
+![alt](https://i.imgur.com/sxuCJtc.png)
 
 ### USER STORIES
 
@@ -10,7 +10,7 @@
 **US-001: SIGN-IN TO W2**
 
 **Description:**
-As a member of NCC, I want to have a sign-in function so that I can take further actions on W2
+As a user, I want to have a sign-in function so that I can take further actions on W2
 
 **Acceptance Criteria:**
 
@@ -35,7 +35,7 @@ AND I am directed to the homepage
 **US-002: CREATE A SIDEBAR**
 
 **Description:**
-As a user I want to have a sidebar which includes all functionalities so that I can find and access to them easier
+As a user, I want to have a sidebar which includes all functionalities so that I can find and access to them easier
 
 **Acceptance Criteria:**
 
@@ -373,7 +373,7 @@ THEN The task details page will be displayed, containing:
 * Comment section  
 * Task history section  
 
-**US-018: Task Comment & Task History section **  
+**US-018: Task Comment & Task History section**  
 
 **Description**:   
 As a user, I want to have a comment and history section under the task detail so that I can comment on it in order to let the participant in that task can keep track of that request and I can view all action of that task  
@@ -400,7 +400,7 @@ THEN All the actions related to that task will be displayed from the newest to o
 
 **8. EMAIL NOTIFICATION**  
 
-**US-019:** 
+**US-019: Sent email notification** 
 
 **Description:**  
 As a user of W2, I want to receive an email notification announcing the status of request and it is linked to the task details after it is submitted so that I can follow the task progress easier  
@@ -421,7 +421,7 @@ THEN I will be directed to that Task Detail page
 
 **9. HANDLE THE REQUEST**  
 
-**US-020:**  
+**US-020: PM approve/reject a request**  
 
 **Description:**  
 As a PM of NCC, I want to have a permission to handle the task submitted by my staff or myself when I view the task details so that I can approve or reject the requests they made  
